@@ -21,7 +21,7 @@ jobs:
         name: Release version
         id: release_version
         run: |
-          app_version="1.0.0"
+          app_version="1.0.1"
           echo "app_version=$app_version" >> $GITHUB_ENV
 
       -
@@ -48,5 +48,5 @@ jobs:
             linux/amd64
           push: true
           tags: |
-            ${{ secrets.DOCKER_USERNAME }}/iev:latest
-            ${{ secrets.DOCKER_USERNAME }}/iev:${{ env.app_version }}
+            ${{ secrets.DOCKER_USERNAME }}/iev_forest:latest
+            ${{ secrets.DOCKER_USERNAME }}/iev_forest:${{ env.app_version }}
