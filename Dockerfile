@@ -43,6 +43,7 @@ RUN apk --update add build-base \
             --enable-openssl \
             --enable-sha3 \
             --enable-shared \
+            --enable-forecast \
             --disable-aes \
             --disable-des \
             --disable-gmp \
